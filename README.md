@@ -1,4 +1,4 @@
-> **Moved (2026-10-23):** Dubu Job Radar now lives at https://ostrichick.github.io/job-search-radar/dubu/ (repository ostrichick/job-search-radar; collector in profiles/dubu). This repository only publishes a redirect page; the code below is kept for history.
+> **Moved:** Dubu Job Radar now lives in ostrichick/job-search-radar (collector in profiles/dubu), served at https://job-radar-lab.pages.dev/. This repository only publishes a redirect page to https://job-radar-lab.pages.dev/nicole/; the code below is kept for history.
 
 # Dubu Job Radar
 
